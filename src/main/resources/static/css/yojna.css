@@ -1,34 +1,17 @@
 body {
-  padding : 10px ;
-
-}
-.highlight { background-color: red; }
-
-
-#exTab1 .tab-content {
-  color : black;
-  background-color: #ECF0F1;
-  padding : 5px 15px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-#exTab2 h3 {
-  color : black;
-  background-color: #ECF0F1;
-  padding : 5px 15px;
+main {
+    flex: 1 0 auto;
 }
 
-
-#exTab1 .nav-pills > li > a {
-  border-radius: 0;
+.product-row-selected {
+    background-color: rgba(13, 110, 253, 0.08);
 }
 
-
-#exTab3 .nav-pills > li > a {
-  border-radius: 4px 4px 0 0 ;
-}
-
-#exTab3 .tab-content {
-  color : white;
-  background-color: #DAF7A6;
-  padding : 5px 15px;
+#yojnaTabContent {
+    background-color: #ffffff;
 }
