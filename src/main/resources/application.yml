@@ -1,9 +1,11 @@
-# Application Common Local Configuration
+# Application Common Configuration
 spring:
-  thymeleaf:
-    cache: false
+  application:
+    name: Yojna - IQI
   profiles:
     active: dev
+  jpa:
+    open-in-view: false
 
 server:
   port: 12345

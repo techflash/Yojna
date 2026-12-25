@@ -1,18 +1,41 @@
 package com.online.yojna.domain;
 
-import javax.persistence.Entity;
-import javax.persistence.Id;
-import javax.persistence.Table;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import java.math.BigDecimal;
 
-@Entity(name = "prod")
+@Entity
 @Table(name = "Product")
 public class Product {
-	@Id
+
+    @Id
+    @Column(name = "product_id", length = 64, nullable = false)
     private String productId;
+
+    @Column(name = "product_name", length = 200, nullable = false)
     private String productName;
-    private float productPrice;
+
+    @Column(name = "product_price", precision = 12, scale = 2, nullable = false)
+    private BigDecimal productPrice;
+
+    @Column(name = "product_type", length = 100)
     private String productType;
+
+    @Column(name = "brand", length = 100)
     private String brand;
+
+    public Product() {
+    }
+
+    public Product(String productId, String productName, BigDecimal productPrice, String productType, String brand) {
+        this.productId = productId;
+        this.productName = productName;
+        this.productPrice = productPrice;
+        this.productType = productType;
+        this.brand = brand;
+    }
 
     public String getProductId() {
         return productId;
@@ -30,11 +53,11 @@ public class Product {
         this.productName = productName;
     }
 
-    public float getProductPrice() {
+    public BigDecimal getProductPrice() {
         return productPrice;
     }
 
-    public void setProductPrice(float productPrice) {
+    public void setProductPrice(BigDecimal productPrice) {
         this.productPrice = productPrice;
     }
 
